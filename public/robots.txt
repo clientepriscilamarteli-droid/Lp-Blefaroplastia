@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://martelliblefaroplastia.com.br/sitemap.xml
